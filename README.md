@@ -237,6 +237,7 @@ C++
 |  |
 | ------- |
 | [1267-count-servers-that-communicate](https://github.com/virajshahir/DSA-Journey/tree/master/1267-count-servers-that-communicate) |
+| [2076-process-restricted-friend-requests](https://github.com/virajshahir/DSA-Journey/tree/master/2076-process-restricted-friend-requests) |
 ## Counting
 |  |
 | ------- |
@@ -273,4 +274,8 @@ C++
 |  |
 | ------- |
 | [3934-smallest-unique-subarray](https://github.com/virajshahir/DSA-Journey/tree/master/3934-smallest-unique-subarray) |
+## Graph Theory
+|  |
+| ------- |
+| [2076-process-restricted-friend-requests](https://github.com/virajshahir/DSA-Journey/tree/master/2076-process-restricted-friend-requests) |
 <!---LeetCode Topics End-->
