@@ -101,6 +101,7 @@ C++
 ## Stack
 |  |
 | ------- |
+| [0094-binary-tree-inorder-traversal](https://github.com/virajshahir/DSA-Journey/tree/master/0094-binary-tree-inorder-traversal) |
 | [0143-reorder-list](https://github.com/virajshahir/DSA-Journey/tree/master/0143-reorder-list) |
 | [0225-implement-stack-using-queues](https://github.com/virajshahir/DSA-Journey/tree/master/0225-implement-stack-using-queues) |
 | [3420-count-non-decreasing-subarrays-after-k-operations](https://github.com/virajshahir/DSA-Journey/tree/master/3420-count-non-decreasing-subarrays-after-k-operations) |
@@ -117,6 +118,7 @@ C++
 ## Tree
 |  |
 | ------- |
+| [0094-binary-tree-inorder-traversal](https://github.com/virajshahir/DSA-Journey/tree/master/0094-binary-tree-inorder-traversal) |
 | [0098-validate-binary-search-tree](https://github.com/virajshahir/DSA-Journey/tree/master/0098-validate-binary-search-tree) |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/virajshahir/DSA-Journey/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
 | [0111-minimum-depth-of-binary-tree](https://github.com/virajshahir/DSA-Journey/tree/master/0111-minimum-depth-of-binary-tree) |
@@ -135,6 +137,7 @@ C++
 ## Binary Tree
 |  |
 | ------- |
+| [0094-binary-tree-inorder-traversal](https://github.com/virajshahir/DSA-Journey/tree/master/0094-binary-tree-inorder-traversal) |
 | [0098-validate-binary-search-tree](https://github.com/virajshahir/DSA-Journey/tree/master/0098-validate-binary-search-tree) |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/virajshahir/DSA-Journey/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
 | [0111-minimum-depth-of-binary-tree](https://github.com/virajshahir/DSA-Journey/tree/master/0111-minimum-depth-of-binary-tree) |
@@ -213,6 +216,7 @@ C++
 ## Depth-First Search
 |  |
 | ------- |
+| [0094-binary-tree-inorder-traversal](https://github.com/virajshahir/DSA-Journey/tree/master/0094-binary-tree-inorder-traversal) |
 | [0098-validate-binary-search-tree](https://github.com/virajshahir/DSA-Journey/tree/master/0098-validate-binary-search-tree) |
 | [0111-minimum-depth-of-binary-tree](https://github.com/virajshahir/DSA-Journey/tree/master/0111-minimum-depth-of-binary-tree) |
 | [0199-binary-tree-right-side-view](https://github.com/virajshahir/DSA-Journey/tree/master/0199-binary-tree-right-side-view) |
